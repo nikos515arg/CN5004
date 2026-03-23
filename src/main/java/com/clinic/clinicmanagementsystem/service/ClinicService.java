@@ -3,6 +3,7 @@ package com.clinic.clinicmanagementsystem.service;
 import com.clinic.clinicmanagementsystem.model.Appointment;
 import com.clinic.clinicmanagementsystem.model.Doctor;
 import com.clinic.clinicmanagementsystem.model.Patient;
+import com.clinic.clinicmanagementsystem.storage.FileManager;
 
 import java.time.LocalDate;
 import java.time.LocalTime;
@@ -13,19 +14,23 @@ public class ClinicService {
     private List<Patient> patients;
     private List<Doctor> doctors;
     private List<Appointment> appointments;
+    private FileManager fileManager;
 
     public ClinicService() {
-        patients = new ArrayList<>();
-        doctors = new ArrayList<>();
-        appointments = new ArrayList<>();
+        fileManager = new FileManager();
+        patients = fileManager.loadPatients();
+        doctors = fileManager.loadDoctors();
+        appointments = fileManager.loadAppointments(patients, doctors);
     }
 
     public void addPatient(Patient patient) {
         patients.add(patient);
+        saveAllData();
     }
 
     public void addDoctor(Doctor doctor) {
         doctors.add(doctor);
+        saveAllData();
     }
 
     public boolean isDoctorAvailable(Doctor doctor, LocalDate date, LocalTime time) {
@@ -46,10 +51,23 @@ public class ClinicService {
     public boolean scheduleAppointment(Appointment appointment) {
         if (isDoctorAvailable(appointment.getDoctor(), appointment.getDate(), appointment.getTime())) {
             appointments.add(appointment);
+            saveAllData();
             return true;
         }
 
         return false;
+    }
+
+    public void saveAllData() {
+        fileManager.savePatients(patients);
+        fileManager.saveDoctors(doctors);
+        fileManager.saveAppointments(appointments);
+    }
+
+    public void loadAllData() {
+        patients = fileManager.loadPatients();
+        doctors = fileManager.loadDoctors();
+        appointments = fileManager.loadAppointments(patients, doctors);
     }
 
     public List<Patient> getPatients() {
