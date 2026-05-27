@@ -602,6 +602,44 @@ public class ClinicService {
         return formatGeneratedId("APT", highestNumber + 1);
     }
 
+    /**
+     * Returns the next available patient ID in PAT1234 format.
+     */
+    public String generateNextPatientId() {
+        int highestNumber = 0;
+        boolean foundPatientId = false;
+
+        for (Patient patient : patients) {
+            int idNumber = extractFormattedIdNumber(patient != null ? patient.getId() : null, PATIENT_ID_PATTERN);
+            if (idNumber > 0) {
+                highestNumber = Math.max(highestNumber, idNumber);
+                foundPatientId = true;
+            }
+        }
+
+        int nextNumber = foundPatientId ? highestNumber + 1 : 7001;
+        return findAvailablePatientId(nextNumber);
+    }
+
+    /**
+     * Returns the next available doctor ID in DOC1234 format.
+     */
+    public String generateNextDoctorId() {
+        int highestNumber = 0;
+        boolean foundDoctorId = false;
+
+        for (Doctor doctor : doctors) {
+            int idNumber = extractFormattedIdNumber(doctor != null ? doctor.getId() : null, DOCTOR_ID_PATTERN);
+            if (idNumber > 0) {
+                highestNumber = Math.max(highestNumber, idNumber);
+                foundDoctorId = true;
+            }
+        }
+
+        int nextNumber = foundDoctorId ? highestNumber + 1 : 1001;
+        return findAvailableDoctorId(nextNumber);
+    }
+
     public boolean hasPatientId(String patientId) {
         return findPatientById(patientId) != null;
     }
@@ -1025,8 +1063,50 @@ public class ClinicService {
         return 0;
     }
 
+    private int extractFormattedIdNumber(String id, Pattern pattern) {
+        String normalizedId = normalizeId(id);
+        Matcher matcher = pattern.matcher(normalizedId);
+        return matcher.matches() ? Integer.parseInt(matcher.group(1)) : 0;
+    }
+
     private String formatGeneratedId(String prefix, int number) {
         return prefix + String.format("%04d", number);
+    }
+
+    private String findAvailablePatientId(int startingNumber) {
+        for (int number = startingNumber; number <= 9999; number++) {
+            String patientId = formatGeneratedId("PAT", number);
+            if (!hasPatientId(patientId)) {
+                return patientId;
+            }
+        }
+
+        for (int number = 1; number < startingNumber && number <= 9999; number++) {
+            String patientId = formatGeneratedId("PAT", number);
+            if (!hasPatientId(patientId)) {
+                return patientId;
+            }
+        }
+
+        return "";
+    }
+
+    private String findAvailableDoctorId(int startingNumber) {
+        for (int number = startingNumber; number <= 9999; number++) {
+            String doctorId = formatGeneratedId("DOC", number);
+            if (!hasDoctorId(doctorId)) {
+                return doctorId;
+            }
+        }
+
+        for (int number = 1; number < startingNumber && number <= 9999; number++) {
+            String doctorId = formatGeneratedId("DOC", number);
+            if (!hasDoctorId(doctorId)) {
+                return doctorId;
+            }
+        }
+
+        return "";
     }
 
     private boolean sameId(String firstId, String secondId) {

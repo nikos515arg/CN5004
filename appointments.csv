@@ -1,0 +1,39 @@
+APT4001,PAT7001,DOC1001,2026-05-28,09:00,,15,Cancelled
+APT4002,PAT7002,DOC1001,2026-05-28,14:00,,45,Cancelled
+APT4003,PAT7003,DOC1002,2026-05-29,10:15,Cleaning and preventive dental visit.,30,Scheduled
+APT4004,PAT7004,DOC1002,2026-05-29,15:15,Neurology assessment follow-up.,60,Scheduled
+APT4005,PAT7005,DOC1003,2026-05-30,11:00,Dermatology review appointment.,45,Scheduled
+APT4006,PAT7006,DOC1003,2026-05-30,14:00,General health monitoring visit.,90,Scheduled
+APT4007,PAT7007,DOC1004,2026-05-31,09:15,Neurology assessment follow-up.,60,Scheduled
+APT4008,PAT7008,DOC1004,2026-05-31,15:15,Short re-examination visit.,120,Scheduled
+APT4009,PAT7009,DOC1005,2026-06-01,10:00,General health monitoring visit.,90,Scheduled
+APT4010,PAT7010,DOC1005,2026-06-01,14:00,,15,Scheduled
+APT4011,PAT7011,DOC1006,2026-06-02,11:15,,120,Scheduled
+APT4013,PAT7013,DOC1007,2026-06-03,09:00,Routine follow-up consultation.,15,Scheduled
+APT4014,PAT7014,DOC1007,2026-06-03,14:00,Dermatology review appointment.,45,Scheduled
+APT4015,PAT7015,DOC1008,2026-06-04,10:15,Cleaning and preventive dental visit.,30,Scheduled
+APT4016,PAT7016,DOC1008,2026-06-04,15:15,Neurology assessment follow-up.,60,Cancelled
+APT4017,PAT7017,DOC1009,2026-06-05,11:00,Dermatology review appointment.,45,Scheduled
+APT4018,PAT7018,DOC1009,2026-06-05,14:00,,90,Scheduled
+APT4019,PAT7019,DOC1010,2026-06-06,09:15,Neurology assessment follow-up.,60,Scheduled
+APT4020,PAT7020,DOC1010,2026-06-06,15:15,Short re-examination visit.,120,Scheduled
+APT4021,PAT7021,DOC1011,2026-05-28,10:00,,90,Scheduled
+APT4022,PAT7022,DOC1011,2026-05-28,14:00,Routine follow-up consultation.,15,Scheduled
+APT4023,PAT7023,DOC1012,2026-05-29,11:15,Short re-examination visit.,120,Scheduled
+APT4024,PAT7024,DOC1012,2026-05-29,15:15,Cleaning and preventive dental visit.,30,Scheduled
+APT4025,PAT7025,DOC1013,2026-05-30,09:00,Routine follow-up consultation.,15,Scheduled
+APT4026,PAT7026,DOC1013,2026-05-30,14:00,,45,Scheduled
+APT4027,PAT7027,DOC1014,2026-05-31,10:15,Cleaning and preventive dental visit.,30,Scheduled
+APT4028,PAT7028,DOC1014,2026-05-31,15:15,Neurology assessment follow-up.,60,Scheduled
+APT4029,PAT7029,DOC1015,2026-06-01,11:00,Dermatology review appointment.,90,Scheduled
+APT4030,PAT7030,DOC1015,2026-06-01,14:00,General health monitoring visit.,90,Cancelled
+APT4031,PAT7031,DOC1016,2026-06-02,09:15,,60,Scheduled
+APT4032,PAT7032,DOC1016,2026-06-02,15:15,Short re-examination visit.,120,Scheduled
+APT4033,PAT7033,DOC1017,2026-06-03,10:00,General health monitoring visit.,90,Scheduled
+APT4034,PAT7034,DOC1017,2026-06-03,14:00,,15,Scheduled
+APT4035,PAT7035,DOC1018,2026-06-04,11:15,Short re-examination visit.,120,Scheduled
+APT4037,PAT7037,DOC1019,2026-06-05,09:00,Routine follow-up consultation.,15,Scheduled
+APT4038,PAT7038,DOC1019,2026-06-05,14:00,Dermatology review appointment.,45,Scheduled
+APT4039,PAT7039,DOC1020,2026-06-06,10:15,Cleaning and preventive dental visit.,30,Scheduled
+APT4040,PAT7040,DOC1020,2026-06-06,15:15,Neurology assessment follow-up.,60,Scheduled
+APT4042,PAT7063,DOC9999,2026-05-28,15:00,,30,Scheduled

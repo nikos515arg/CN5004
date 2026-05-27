@@ -1,0 +1,99 @@
+PAT7001,Nikos Papadopoulos,18,6900100001,"Fokionos Negri 10, Athens, 11361, ATTICA",A+,,Annual preventive check-up.,Eleni Papadopoulos - 6900600001,patient7001@smilezone.gr,Male
+PAT7002,Giorgos Stamatiou,25,6900100002,"Solonos 13, Thessaloniki, 54622, CENTRAL MACEDONIA",A-,Penicillin,Needs follow-up blood tests.,Giorgos Stamatiou - 6900600002,patient7002@smilezone.gr,Male
+PAT7003,Dimitris Ioannidis,32,6900100003,"Tsimiski 16, Patras, 26221, WESTERN GREECE",B+,,History of migraines.,Sofia Ioannidis - 6900600003,patient7003@smilezone.gr,Male
+PAT7004,Kostas Vasileiou,39,6900100004,"Ermou 19, Heraklion, 71202, CRETE",B-,Pollen,Under thyroid medication.,Kostas Vasileiou - 6900600004,patient7004@smilezone.gr,Male
+PAT7005,Panagiotis Petridis,46,6900100005,"Patision 22, Larisa, 41221, THESSALY",AB+,,Reports mild back pain.,Anna Petridis - 6900600005,patient7005@smilezone.gr,Male
+PAT7006,Christos Georgiou,53,6900100006,"Kifisias 25, Volos, 38221, THESSALY",AB-,Dust,No significant medical history.,Manolis Georgiou - 6900600006,patient7006@smilezone.gr,Male
+PAT7007,Michalis Mavridis,60,6900100007,"Egnatia 28, Ioannina, 45221, EPIRUS",O+,,Monitoring blood pressure.,Despina Mavridis - 6900600007,patient7007@smilezone.gr,Male
+PAT7008,Antonis Antoniou,67,6900100008,"Mitropoleos 31, Kalamata, 24100, PELOPONNESE",O-,Seafood,Seasonal allergies noted.,Vasilis Antoniou - 6900600008,patient7008@smilezone.gr,Male
+PAT7009,Spyros Theodoridis,74,6900100009,"25is Martiou 34, Chania, 73131, CRETE",A+,,Annual preventive check-up.,Eleni Theodoridis - 6900600009,patient7009@smilezone.gr,Male
+PAT7010,Vasilis Karagiannis,81,6900100010,"Venizelou 37, Alexandroupoli, 68100, EAST MACEDONIA AND THRACE",A-,Lactose,Needs follow-up blood tests.,Giorgos Karagiannis - 6900600010,patient7010@smilezone.gr,Male
+PAT7011,Thanasis Lampropoulos,20,6900100011,"Dimokratias 40, Athens, 11361, ATTICA",B+,,History of migraines.,Sofia Lampropoulos - 6900600011,patient7011@smilezone.gr,Male
+PAT7013,Nikos Athanasiou,34,6900100013,"Fokionos Negri 46, Patras, 26221, WESTERN GREECE",AB+,,Reports mild back pain.,Anna Athanasiou - 6900600013,patient7013@smilezone.gr,Male
+PAT7014,Giorgos Nikolaou,41,6900100014,"Solonos 49, Heraklion, 71202, CRETE",AB-,Pollen,No significant medical history.,Manolis Nikolaou - 6900600014,patient7014@smilezone.gr,Male
+PAT7015,Dimitris Michailidis,48,6900100015,"Tsimiski 52, Larisa, 41221, THESSALY",O+,,Monitoring blood pressure.,Despina Michailidis - 6900600015,patient7015@smilezone.gr,Male
+PAT7016,Kostas Papadopoulos,55,6900100016,"Ermou 55, Volos, 38221, THESSALY",O-,Dust,Seasonal allergies noted.,Vasilis Papadopoulos - 6900600016,patient7016@smilezone.gr,Male
+PAT7017,Panagiotis Stamatiou,62,6900100017,"Patision 58, Ioannina, 45221, EPIRUS",A+,,Annual preventive check-up.,Eleni Stamatiou - 6900600017,patient7017@smilezone.gr,Male
+PAT7018,Christos Ioannidis,69,6900100018,"Kifisias 61, Kalamata, 24100, PELOPONNESE",A-,Seafood,Needs follow-up blood tests.,Giorgos Ioannidis - 6900600018,patient7018@smilezone.gr,Male
+PAT7019,Michalis Vasileiou,76,6900100019,"Egnatia 64, Chania, 73131, CRETE",B+,,History of migraines.,Sofia Vasileiou - 6900600019,patient7019@smilezone.gr,Male
+PAT7020,Antonis Petridis,83,6900100020,"Mitropoleos 67, Alexandroupoli, 68100, EAST MACEDONIA AND THRACE",B-,Lactose,Under thyroid medication.,Kostas Petridis - 6900600020,patient7020@smilezone.gr,Male
+PAT7021,Spyros Georgiou,22,6900100021,"25is Martiou 70, Athens, 11361, ATTICA",AB+,,Reports mild back pain.,Anna Georgiou - 6900600021,patient7021@smilezone.gr,Male
+PAT7022,Vasilis Mavridis,29,6900100022,"Venizelou 73, Thessaloniki, 54622, CENTRAL MACEDONIA",AB-,Penicillin,No significant medical history.,Manolis Mavridis - 6900600022,patient7022@smilezone.gr,Male
+PAT7023,Thanasis Antoniou,36,6900100023,"Dimokratias 76, Patras, 26221, WESTERN GREECE",O+,,Monitoring blood pressure.,Despina Antoniou - 6900600023,patient7023@smilezone.gr,Male
+PAT7024,Alexandros Theodoridis,43,6900100024,"Agiou Dimitriou 79, Heraklion, 71202, CRETE",O-,Pollen,Seasonal allergies noted.,Vasilis Theodoridis - 6900600024,patient7024@smilezone.gr,Male
+PAT7025,Nikos Karagiannis,50,6900100025,"Fokionos Negri 82, Larisa, 41221, THESSALY",A+,,Annual preventive check-up.,Eleni Karagiannis - 6900600025,patient7025@smilezone.gr,Male
+PAT7026,Giorgos Lampropoulos,57,6900100026,"Solonos 85, Volos, 38221, THESSALY",A-,Dust,Needs follow-up blood tests.,Giorgos Lampropoulos - 6900600026,patient7026@smilezone.gr,Male
+PAT7027,Dimitris Dimitriou,64,6900100027,"Tsimiski 88, Ioannina, 45221, EPIRUS",B+,,History of migraines.,Sofia Dimitriou - 6900600027,patient7027@smilezone.gr,Male
+PAT7028,Kostas Athanasiou,71,6900100028,"Ermou 91, Kalamata, 24100, PELOPONNESE",B-,Seafood,Under thyroid medication.,Kostas Athanasiou - 6900600028,patient7028@smilezone.gr,Male
+PAT7029,Panagiotis Nikolaou,78,6900100029,"Patision 94, Chania, 73131, CRETE",AB+,,Reports mild back pain.,Anna Nikolaou - 6900600029,patient7029@smilezone.gr,Male
+PAT7030,Christos Michailidis,85,6900100030,"Kifisias 97, Alexandroupoli, 68100, EAST MACEDONIA AND THRACE",AB-,Lactose,No significant medical history.,Manolis Michailidis - 6900600030,patient7030@smilezone.gr,Male
+PAT7031,Michalis Papadopoulos,24,6900100031,"Egnatia 10, Athens, 11361, ATTICA",O+,,Monitoring blood pressure.,Despina Papadopoulos - 6900600031,patient7031@smilezone.gr,Male
+PAT7032,Antonis Stamatiou,31,6900100032,"Mitropoleos 13, Thessaloniki, 54622, CENTRAL MACEDONIA",O-,Penicillin,Seasonal allergies noted.,Vasilis Stamatiou - 6900600032,patient7032@smilezone.gr,Male
+PAT7033,Spyros Ioannidis,38,6900100033,"25is Martiou 16, Patras, 26221, WESTERN GREECE",A+,,Annual preventive check-up.,Eleni Ioannidis - 6900600033,patient7033@smilezone.gr,Male
+PAT7034,Vasilis Vasileiou,45,6900100034,"Venizelou 19, Heraklion, 71202, CRETE",A-,Pollen,Needs follow-up blood tests.,Giorgos Vasileiou - 6900600034,patient7034@smilezone.gr,Male
+PAT7035,Thanasis Petridis,52,6900100035,"Dimokratias 22, Larisa, 41221, THESSALY",B+,,History of migraines.,Sofia Petridis - 6900600035,patient7035@smilezone.gr,Male
+PAT7037,Nikos Mavridis,66,6900100037,"Fokionos Negri 28, Ioannina, 45221, EPIRUS",AB+,,Reports mild back pain.,Anna Mavridis - 6900600037,patient7037@smilezone.gr,Male
+PAT7038,Giorgos Antoniou,73,6900100038,"Solonos 31, Kalamata, 24100, PELOPONNESE",AB-,Seafood,No significant medical history.,Manolis Antoniou - 6900600038,patient7038@smilezone.gr,Male
+PAT7039,Dimitris Theodoridis,80,6900100039,"Tsimiski 34, Chania, 73131, CRETE",O+,,Monitoring blood pressure.,Despina Theodoridis - 6900600039,patient7039@smilezone.gr,Male
+PAT7040,Kostas Karagiannis,19,6900100040,"Ermou 37, Alexandroupoli, 68100, EAST MACEDONIA AND THRACE",O-,Lactose,Seasonal allergies noted.,Vasilis Karagiannis - 6900600040,patient7040@smilezone.gr,Male
+PAT7041,Panagiotis Lampropoulos,26,6900100041,"Patision 40, Athens, 11361, ATTICA",A+,,Annual preventive check-up.,Eleni Lampropoulos - 6900600041,patient7041@smilezone.gr,Male
+PAT7042,Christos Dimitriou,33,6900100042,"Kifisias 43, Thessaloniki, 54622, CENTRAL MACEDONIA",A-,Penicillin,Needs follow-up blood tests.,Giorgos Dimitriou - 6900600042,patient7042@smilezone.gr,Male
+PAT7043,Michalis Athanasiou,40,6900100043,"Egnatia 46, Patras, 26221, WESTERN GREECE",B+,,History of migraines.,Sofia Athanasiou - 6900600043,patient7043@smilezone.gr,Male
+PAT7044,Antonis Nikolaou,47,6900100044,"Mitropoleos 49, Heraklion, 71202, CRETE",B-,Pollen,Under thyroid medication.,Kostas Nikolaou - 6900600044,patient7044@smilezone.gr,Male
+PAT7045,Spyros Michailidis,54,6900100045,"25is Martiou 52, Larisa, 41221, THESSALY",AB+,,Reports mild back pain.,Anna Michailidis - 6900600045,patient7045@smilezone.gr,Male
+PAT7046,Vasilis Papadopoulos,61,6900100046,"Venizelou 55, Volos, 38221, THESSALY",AB-,Dust,No significant medical history.,Manolis Papadopoulos - 6900600046,patient7046@smilezone.gr,Male
+PAT7047,Thanasis Stamatiou,68,6900100047,"Dimokratias 58, Ioannina, 45221, EPIRUS",O+,,Monitoring blood pressure.,Despina Stamatiou - 6900600047,patient7047@smilezone.gr,Male
+PAT7048,Alexandros Ioannidis,75,6900100048,"Agiou Dimitriou 61, Kalamata, 24100, PELOPONNESE",O-,Seafood,Seasonal allergies noted.,Vasilis Ioannidis - 6900600048,patient7048@smilezone.gr,Male
+PAT7049,Nikos Vasileiou,82,6900100049,"Fokionos Negri 64, Chania, 73131, CRETE",A+,,Annual preventive check-up.,Eleni Vasileiou - 6900600049,patient7049@smilezone.gr,Male
+PAT7050,Giorgos Petridis,21,6900100050,"Solonos 67, Alexandroupoli, 68100, EAST MACEDONIA AND THRACE",A-,Lactose,Needs follow-up blood tests.,Giorgos Petridis - 6900600050,patient7050@smilezone.gr,Male
+PAT7051,Anna Georgiou,28,6900100051,"Tsimiski 70, Athens, 11361, ATTICA",B+,,History of migraines.,Sofia Georgiou - 6900600051,patient7051@smilezone.gr,Female
+PAT7052,Sofia Mavridou,35,6900100052,"Ermou 73, Thessaloniki, 54622, CENTRAL MACEDONIA",B-,Penicillin,Under thyroid medication.,Kostas Mavridou - 6900600052,patient7052@smilezone.gr,Female
+PAT7053,Katerina Antoniou,42,6900100053,"Patision 76, Patras, 26221, WESTERN GREECE",AB+,,Reports mild back pain.,Anna Antoniou - 6900600053,patient7053@smilezone.gr,Female
+PAT7054,Paraskevi Theodoridou,49,6900100054,"Kifisias 79, Heraklion, 71202, CRETE",AB-,Pollen,No significant medical history.,Manolis Theodoridou - 6900600054,patient7054@smilezone.gr,Female
+PAT7055,Despina Karagianni,56,6900100055,"Egnatia 82, Larisa, 41221, THESSALY",O+,,Monitoring blood pressure.,Despina Karagianni - 6900600055,patient7055@smilezone.gr,Female
+PAT7056,Vasiliki Lampropoulou,63,6900100056,"Mitropoleos 85, Volos, 38221, THESSALY",O-,Dust,Seasonal allergies noted.,Vasilis Lampropoulou - 6900600056,patient7056@smilezone.gr,Female
+PAT7057,Anastasia Dimitriou,70,6900100057,"25is Martiou 88, Ioannina, 45221, EPIRUS",A+,,Annual preventive check-up.,Eleni Dimitriou - 6900600057,patient7057@smilezone.gr,Female
+PAT7058,Ioanna Athanasiou,77,6900100058,"Venizelou 91, Kalamata, 24100, PELOPONNESE",A-,Seafood,Needs follow-up blood tests.,Giorgos Athanasiou - 6900600058,patient7058@smilezone.gr,Female
+PAT7059,Evangelia Nikolaou,84,6900100059,"Dimokratias 94, Chania, 73131, CRETE",B+,,History of migraines.,Sofia Nikolaou - 6900600059,patient7059@smilezone.gr,Female
+PAT7060,Christina Michailidou,23,6900100060,"Agiou Dimitriou 97, Alexandroupoli, 68100, EAST MACEDONIA AND THRACE",B-,Lactose,Under thyroid medication.,Kostas Michailidou - 6900600060,patient7060@smilezone.gr,Female
+PAT7061,Maria Papadopoulou,30,6900100061,"Fokionos Negri 10, Athens, 11361, ATTICA",AB+,,Reports mild back pain.,Anna Papadopoulou - 6900600061,patient7061@smilezone.gr,Female
+PAT7062,Eleni Stamatiou,37,6900100062,"Solonos 13, Thessaloniki, 54622, CENTRAL MACEDONIA",AB-,Penicillin,No significant medical history.,Manolis Stamatiou - 6900600062,patient7062@smilezone.gr,Female
+PAT7063,Anna Ioannidou,44,6900100063,"Tsimiski 16, Patras, 26221, WESTERN GREECE",O+,,Monitoring blood pressure.,Despina Ioannidou - 6900600063,patient7063@smilezone.gr,Female
+PAT7064,Sofia Vasileiou,51,6900100064,"Ermou 19, Heraklion, 71202, CRETE",O-,Pollen,Seasonal allergies noted.,Vasilis Vasileiou - 6900600064,patient7064@smilezone.gr,Female
+PAT7065,Katerina Petridou,58,6900100065,"Patision 22, Larisa, 41221, THESSALY",A+,,Annual preventive check-up.,Eleni Petridou - 6900600065,patient7065@smilezone.gr,Female
+PAT7066,Paraskevi Georgiou,65,6900100066,"Kifisias 25, Volos, 38221, THESSALY",A-,Dust,Needs follow-up blood tests.,Giorgos Georgiou - 6900600066,patient7066@smilezone.gr,Female
+PAT7067,Despina Mavridou,72,6900100067,"Egnatia 28, Ioannina, 45221, EPIRUS",B+,,History of migraines.,Sofia Mavridou - 6900600067,patient7067@smilezone.gr,Female
+PAT7068,Vasiliki Antoniou,79,6900100068,"Mitropoleos 31, Kalamata, 24100, PELOPONNESE",B-,Seafood,Under thyroid medication.,Kostas Antoniou - 6900600068,patient7068@smilezone.gr,Female
+PAT7069,Anastasia Theodoridou,18,6900100069,"25is Martiou 34, Chania, 73131, CRETE",AB+,,Reports mild back pain.,Anna Theodoridou - 6900600069,patient7069@smilezone.gr,Female
+PAT7070,Ioanna Karagianni,25,6900100070,"Venizelou 37, Alexandroupoli, 68100, EAST MACEDONIA AND THRACE",AB-,Lactose,No significant medical history.,Manolis Karagianni - 6900600070,patient7070@smilezone.gr,Female
+PAT7071,Evangelia Lampropoulou,32,6900100071,"Dimokratias 40, Athens, 11361, ATTICA",O+,,Monitoring blood pressure.,Despina Lampropoulou - 6900600071,patient7071@smilezone.gr,Female
+PAT7072,Christina Dimitriou,39,6900100072,"Agiou Dimitriou 43, Thessaloniki, 54622, CENTRAL MACEDONIA",O-,Penicillin,Seasonal allergies noted.,Vasilis Dimitriou - 6900600072,patient7072@smilezone.gr,Female
+PAT7073,Maria Athanasiou,46,6900100073,"Fokionos Negri 46, Patras, 26221, WESTERN GREECE",A+,,Annual preventive check-up.,Eleni Athanasiou - 6900600073,patient7073@smilezone.gr,Female
+PAT7074,Eleni Nikolaou,53,6900100074,"Solonos 49, Heraklion, 71202, CRETE",A-,Pollen,Needs follow-up blood tests.,Giorgos Nikolaou - 6900600074,patient7074@smilezone.gr,Female
+PAT7075,Anna Michailidou,60,6900100075,"Tsimiski 52, Larisa, 41221, THESSALY",B+,,History of migraines.,Sofia Michailidou - 6900600075,patient7075@smilezone.gr,Female
+PAT7076,Sofia Papadopoulou,67,6900100076,"Ermou 55, Volos, 38221, THESSALY",B-,Dust,Under thyroid medication.,Kostas Papadopoulou - 6900600076,patient7076@smilezone.gr,Female
+PAT7077,Katerina Stamatiou,74,6900100077,"Patision 58, Ioannina, 45221, EPIRUS",AB+,,Reports mild back pain.,Anna Stamatiou - 6900600077,patient7077@smilezone.gr,Female
+PAT7078,Paraskevi Ioannidou,81,6900100078,"Kifisias 61, Kalamata, 24100, PELOPONNESE",AB-,Seafood,No significant medical history.,Manolis Ioannidou - 6900600078,patient7078@smilezone.gr,Female
+PAT7079,Despina Vasileiou,20,6900100079,"Egnatia 64, Chania, 73131, CRETE",O+,,Monitoring blood pressure.,Despina Vasileiou - 6900600079,patient7079@smilezone.gr,Female
+PAT7080,Vasiliki Petridou,27,6900100080,"Mitropoleos 67, Alexandroupoli, 68100, EAST MACEDONIA AND THRACE",O-,Lactose,Seasonal allergies noted.,Vasilis Petridou - 6900600080,patient7080@smilezone.gr,Female
+PAT7081,Anastasia Georgiou,34,6900100081,"25is Martiou 70, Athens, 11361, ATTICA",A+,,Annual preventive check-up.,Eleni Georgiou - 6900600081,patient7081@smilezone.gr,Female
+PAT7082,Ioanna Mavridou,41,6900100082,"Venizelou 73, Thessaloniki, 54622, CENTRAL MACEDONIA",A-,Penicillin,Needs follow-up blood tests.,Giorgos Mavridou - 6900600082,patient7082@smilezone.gr,Female
+PAT7083,Evangelia Antoniou,48,6900100083,"Dimokratias 76, Patras, 26221, WESTERN GREECE",B+,,History of migraines.,Sofia Antoniou - 6900600083,patient7083@smilezone.gr,Female
+PAT7084,Christina Theodoridou,55,6900100084,"Agiou Dimitriou 79, Heraklion, 71202, CRETE",B-,Pollen,Under thyroid medication.,Kostas Theodoridou - 6900600084,patient7084@smilezone.gr,Female
+PAT7085,Maria Karagianni,62,6900100085,"Fokionos Negri 82, Larisa, 41221, THESSALY",AB+,,Reports mild back pain.,Anna Karagianni - 6900600085,patient7085@smilezone.gr,Female
+PAT7086,Eleni Lampropoulou,69,6900100086,"Solonos 85, Volos, 38221, THESSALY",AB-,Dust,No significant medical history.,Manolis Lampropoulou - 6900600086,patient7086@smilezone.gr,Female
+PAT7087,Anna Dimitriou,76,6900100087,"Tsimiski 88, Ioannina, 45221, EPIRUS",O+,,Monitoring blood pressure.,Despina Dimitriou - 6900600087,patient7087@smilezone.gr,Female
+PAT7088,Sofia Athanasiou,83,6900100088,"Ermou 91, Kalamata, 24100, PELOPONNESE",O-,Seafood,Seasonal allergies noted.,Vasilis Athanasiou - 6900600088,patient7088@smilezone.gr,Female
+PAT7089,Katerina Nikolaou,22,6900100089,"Patision 94, Chania, 73131, CRETE",A+,,Annual preventive check-up.,Eleni Nikolaou - 6900600089,patient7089@smilezone.gr,Female
+PAT7090,Paraskevi Michailidou,29,6900100090,"Kifisias 97, Alexandroupoli, 68100, EAST MACEDONIA AND THRACE",A-,Lactose,Needs follow-up blood tests.,Giorgos Michailidou - 6900600090,patient7090@smilezone.gr,Female
+PAT7091,Despina Papadopoulou,36,6900100091,"Egnatia 10, Athens, 11361, ATTICA",B+,,History of migraines.,Sofia Papadopoulou - 6900600091,patient7091@smilezone.gr,Female
+PAT7092,Vasiliki Stamatiou,43,6900100092,"Mitropoleos 13, Thessaloniki, 54622, CENTRAL MACEDONIA",B-,Penicillin,Under thyroid medication.,Kostas Stamatiou - 6900600092,patient7092@smilezone.gr,Female
+PAT7093,Anastasia Ioannidou,50,6900100093,"25is Martiou 16, Patras, 26221, WESTERN GREECE",AB+,,Reports mild back pain.,Anna Ioannidou - 6900600093,patient7093@smilezone.gr,Female
+PAT7094,Ioanna Vasileiou,57,6900100094,"Venizelou 19, Heraklion, 71202, CRETE",AB-,Pollen,No significant medical history.,Manolis Vasileiou - 6900600094,patient7094@smilezone.gr,Female
+PAT7095,Evangelia Petridou,64,6900100095,"Dimokratias 22, Larisa, 41221, THESSALY",O+,,Monitoring blood pressure.,Despina Petridou - 6900600095,patient7095@smilezone.gr,Female
+PAT7096,Christina Georgiou,71,6900100096,"Agiou Dimitriou 25, Volos, 38221, THESSALY",O-,Dust,Seasonal allergies noted.,Vasilis Georgiou - 6900600096,patient7096@smilezone.gr,Female
+PAT7097,Maria Mavridou,78,6900100097,"Fokionos Negri 28, Ioannina, 45221, EPIRUS",A+,,Annual preventive check-up.,Eleni Mavridou - 6900600097,patient7097@smilezone.gr,Female
+PAT7098,Eleni Antoniou,85,6900100098,"Solonos 31, Kalamata, 24100, PELOPONNESE",A-,Seafood,Needs follow-up blood tests.,Giorgos Antoniou - 6900600098,patient7098@smilezone.gr,Female
+PAT7099,Anna Theodoridou,24,6900100099,"Tsimiski 34, Chania, 73131, CRETE",B+,,History of migraines.,Sofia Theodoridou - 6900600099,patient7099@smilezone.gr,Female
+PAT7100,Sofia Karagianni,31,6900100100,"Ermou 37, Alexandroupoli, 68100, EAST MACEDONIA AND THRACE",B-,Lactose,Under thyroid medication.,Kostas Karagianni - 6900600100,patient7100@smilezone.gr,Female
+PAT9999,Test Patient,25,6912345678,"Test Street 10, Athens, 11111, ATTICA",O+,None,Test Notes,6999999999,test.patient@gmail.com,Male

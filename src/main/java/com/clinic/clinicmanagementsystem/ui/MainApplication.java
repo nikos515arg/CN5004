@@ -14,6 +14,7 @@ import javafx.scene.control.Button;
 import javafx.scene.control.ButtonType;
 import javafx.scene.control.ComboBox;
 import javafx.scene.control.ContextMenu;
+import javafx.scene.control.Control;
 import javafx.scene.control.DateCell;
 import javafx.scene.control.DatePicker;
 import javafx.scene.control.Label;
@@ -27,6 +28,8 @@ import javafx.scene.layout.HBox;
 import javafx.scene.layout.Region;
 import javafx.scene.layout.Priority;
 import javafx.scene.layout.VBox;
+import javafx.scene.input.KeyCode;
+import javafx.scene.input.KeyEvent;
 import javafx.stage.Stage;
 
 import java.time.LocalDate;
@@ -480,7 +483,8 @@ public class MainApplication extends Application {
                 "AB+",
                 "AB-",
                 "O+",
-                "O-"
+                "O-",
+                "Unknown"
         );
         TextField streetNameField = createTextField("Enter street name");
         TextField streetNumberField = createTextField("Enter street number");
@@ -503,9 +507,16 @@ public class MainApplication extends Application {
                 "CENTRAL GREECE"
         );
         TextField allergiesField = createTextField("Enter allergies (optional)");
+        Button noAllergiesButton = createActionButton("None");
+        noAllergiesButton.setPrefWidth(80);
+        noAllergiesButton.setOnAction(event -> allergiesField.setText("None"));
+        HBox allergiesInputRow = new HBox(8, allergiesField, noAllergiesButton);
+        allergiesInputRow.setAlignment(Pos.CENTER_LEFT);
+        HBox.setHgrow(allergiesField, Priority.ALWAYS);
         TextField medicalNotesField = createTextField("Enter medical notes");
         TextField emergencyContactField = createTextField("Enter emergency contact");
 
+        Runnable showNextPatientId = () -> idField.setText(clinicService.generateNextPatientId());
         Runnable clearPatientForm = () -> {
             clearTextFields(
                     idField,
@@ -524,6 +535,9 @@ public class MainApplication extends Application {
             genderComboBox.setValue(null);
             bloodTypeComboBox.setValue(null);
             regionComboBox.setValue(null);
+            if (!editMode) {
+                showNextPatientId.run();
+            }
         };
 
         if (editMode) {
@@ -538,7 +552,27 @@ public class MainApplication extends Application {
             allergiesField.setText(patientToEdit.getAllergies());
             medicalNotesField.setText(patientToEdit.getMedicalNotes());
             emergencyContactField.setText(patientToEdit.getEmergencyContact());
+        } else {
+            showNextPatientId.run();
         }
+
+        setupArrowKeyNavigation(List.of(
+                idField,
+                fullNameField,
+                ageField,
+                phoneField,
+                emailField,
+                genderComboBox,
+                bloodTypeComboBox,
+                streetNameField,
+                streetNumberField,
+                cityField,
+                postalCodeField,
+                regionComboBox,
+                allergiesField,
+                medicalNotesField,
+                emergencyContactField
+        ));
 
         Button primaryButton = createActionButton(editMode ? "Save Patient Changes" : "Add Patient");
         primaryButton.setPrefWidth(170);
@@ -597,7 +631,7 @@ public class MainApplication extends Application {
                     phone,
                     buildPatientAddress(streetName, streetNumber, city, postalCode, region),
                     bloodType,
-                    allergiesField.getText().trim(),
+                    defaultToNone(allergiesField.getText()),
                     medicalNotesField.getText().trim(),
                     emergencyContactField.getText().trim(),
                     email,
@@ -618,7 +652,7 @@ public class MainApplication extends Application {
                 }
             } else {
                 if (clinicService.hasPatientId(patientId)) {
-                    updateMainStatus("A patient with this ID already exists.");
+                    updateMainStatus("Patient ID already exists.");
                     return;
                 }
 
@@ -661,7 +695,7 @@ public class MainApplication extends Application {
                 ),
                 createSectionBox(
                         "Medical Details",
-                        createFieldBox("Allergies", allergiesField),
+                        createFieldBox("Allergies", allergiesInputRow),
                         createFieldBox("Medical Notes", medicalNotesField),
                         createFieldBox("Emergency Contact", emergencyContactField)
                 ),
@@ -783,6 +817,7 @@ public class MainApplication extends Application {
         TextField emailField = createTextField("Enter email");
         TextField universityField = createTextField("Enter university");
 
+        Runnable showNextDoctorId = () -> idField.setText(clinicService.generateNextDoctorId());
         Runnable clearDoctorForm = () -> {
             clearTextFields(
                     idField,
@@ -796,6 +831,9 @@ public class MainApplication extends Application {
             );
             specializationComboBox.setValue(null);
             customSpecializationField.setDisable(true);
+            if (!editMode) {
+                showNextDoctorId.run();
+            }
         };
 
         if (editMode) {
@@ -807,7 +845,21 @@ public class MainApplication extends Application {
             roomNumberField.setText(doctorToEdit.getRoomNumber());
             emailField.setText(doctorToEdit.getEmail());
             universityField.setText(doctorToEdit.getUniversity());
+        } else {
+            showNextDoctorId.run();
         }
+
+        setupArrowKeyNavigation(List.of(
+                idField,
+                fullNameField,
+                specializationComboBox,
+                customSpecializationField,
+                phoneField,
+                emailField,
+                yearsOfExperienceField,
+                roomNumberField,
+                universityField
+        ));
 
         Button primaryButton = createActionButton(editMode ? "Save Doctor Changes" : "Add Doctor");
         primaryButton.setPrefWidth(170);
@@ -877,7 +929,7 @@ public class MainApplication extends Application {
                 }
             } else {
                 if (clinicService.hasDoctorId(doctorId)) {
-                    updateMainStatus("A doctor with this ID already exists.");
+                    updateMainStatus("Doctor ID already exists.");
                     return;
                 }
 
@@ -1863,8 +1915,52 @@ public class MainApplication extends Application {
         }
     }
 
+    private void setupArrowKeyNavigation(List<Control> controls) {
+        for (int i = 0; i < controls.size(); i++) {
+            Control control = controls.get(i);
+            int currentIndex = i;
+
+            control.addEventFilter(KeyEvent.KEY_PRESSED, event -> {
+                if (event.getCode() != KeyCode.DOWN && event.getCode() != KeyCode.UP) {
+                    return;
+                }
+
+                if (shouldKeepArrowKeyForControl(control)) {
+                    return;
+                }
+
+                int direction = event.getCode() == KeyCode.DOWN ? 1 : -1;
+                moveFocusToNextFormControl(controls, currentIndex, direction);
+                event.consume();
+            });
+        }
+    }
+
+    private boolean shouldKeepArrowKeyForControl(Control control) {
+        return control instanceof ComboBox<?> comboBox && comboBox.isShowing();
+    }
+
+    private void moveFocusToNextFormControl(List<Control> controls, int currentIndex, int direction) {
+        int nextIndex = currentIndex + direction;
+
+        while (nextIndex >= 0 && nextIndex < controls.size()) {
+            Control nextControl = controls.get(nextIndex);
+            if (nextControl != null && nextControl.isVisible() && !nextControl.isDisabled()) {
+                nextControl.requestFocus();
+                return;
+            }
+
+            nextIndex += direction;
+        }
+    }
+
     private String normalizeIdInput(String idText) {
         return idText == null ? "" : idText.trim().toUpperCase();
+    }
+
+    private String defaultToNone(String text) {
+        String cleanedText = text == null ? "" : text.trim();
+        return cleanedText.isEmpty() ? "None" : cleanedText;
     }
 
     private ComboBox<String> createDoctorSpecializationComboBox(String promptText) {
